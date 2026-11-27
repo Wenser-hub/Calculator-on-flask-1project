@@ -21,7 +21,7 @@ def index():
             if num2 != 0:
                 result = num1 / num2
             else:
-                print('Делить на ноль нельзя')
+                result = 'Делить на ноль нельзя'
 
     return render_template("calc.html", result=result)
 
